@@ -1,0 +1,21 @@
+
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.mp3
+*.wav
+*.jpg
+*.jpeg
+*.png
+*.gif
+
+# Media klasörü varsa
+media/
+videos/
+images/
+Tex/
+texts/
+
+__pycache__/
+.env

@@ -1,3 +1,0 @@
-# This file is used internally by FFMPEG.
-file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/fj/media/videos/3b1bProbability/1080p60/partial_movie_files/Randomising/3977891868_1824115967_416913926.mp4'
-file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/fj/media/videos/3b1bProbability/1080p60/partial_movie_files/Randomising/2852726489_1141282389_2622437117.mp4'

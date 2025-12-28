@@ -1,4 +1,0 @@
-# This file is used internally by FFMPEG.
-file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/fj/media/videos/sinecurve2/1080p60/partial_movie_files/sinecurve2/3977891868_804019694_3122415100.mp4'
-file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/fj/media/videos/sinecurve2/1080p60/partial_movie_files/sinecurve2/2852726489_140845305_2268409079.mp4'
-file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/fj/media/videos/sinecurve2/1080p60/partial_movie_files/sinecurve2/2852726489_1190504341_2165537831.mp4'
