@@ -1,0 +1,5 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/manim_curve/1080p60/partial_movie_files/SecondExample/3977891868_1863726296_223132457.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/manim_curve/1080p60/partial_movie_files/SecondExample/2852726489_3403965112_3092733881.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/manim_curve/1080p60/partial_movie_files/SecondExample/2852726489_1213746815_59729601.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/manim_curve/1080p60/partial_movie_files/SecondExample/2852726489_1141282389_693171664.mp4'

@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/epsilon_delta/1080p60/partial_movie_files/ED/3977891868_123554531_3642230486.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/epsilon_delta/1080p60/partial_movie_files/ED/2852726489_1619551040_1390791487.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/epsilon_delta/1080p60/partial_movie_files/ED/2852726489_164164602_1962693006.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/epsilon_delta/1080p60/partial_movie_files/ED/2852726489_267246416_2974950975.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/epsilon_delta/1080p60/partial_movie_files/ED/2852726489_1704852926_21572817.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/epsilon_delta/1080p60/partial_movie_files/ED/2852726489_1619551040_1145798525.mp4'

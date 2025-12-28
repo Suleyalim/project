@@ -1,0 +1,2 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/manim_animation2/1080p60/partial_movie_files/ConflictingAnimations/3977891868_4177258338_666618010.mp4'

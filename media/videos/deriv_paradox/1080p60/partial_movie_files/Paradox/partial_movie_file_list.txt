@@ -1,0 +1,10 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/deriv_paradox/1080p60/partial_movie_files/Paradox/3977891868_4113731498_2859486877.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/deriv_paradox/1080p60/partial_movie_files/Paradox/2852726489_2493694972_1695168808.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/deriv_paradox/1080p60/partial_movie_files/Paradox/2852726489_1141282389_564489762.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/deriv_paradox/1080p60/partial_movie_files/Paradox/2852726489_2691390320_3522482026.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/deriv_paradox/1080p60/partial_movie_files/Paradox/2852726489_1704852926_1948717440.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/deriv_paradox/1080p60/partial_movie_files/Paradox/2852726489_1077017109_2045513988.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/deriv_paradox/1080p60/partial_movie_files/Paradox/2852726489_1704852926_1126576285.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/deriv_paradox/1080p60/partial_movie_files/Paradox/2852726489_821198520_1682588856.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/deriv_paradox/1080p60/partial_movie_files/Paradox/2852726489_1704852926_1326983530.mp4'

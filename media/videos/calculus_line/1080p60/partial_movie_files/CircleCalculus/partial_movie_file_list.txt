@@ -1,0 +1,8 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/calculus_line/1080p60/partial_movie_files/CircleCalculus/3977891868_123554531_3833514728.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/calculus_line/1080p60/partial_movie_files/CircleCalculus/2852726489_3439979435_722707245.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/calculus_line/1080p60/partial_movie_files/CircleCalculus/2852726489_1847549871_395789227.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/calculus_line/1080p60/partial_movie_files/CircleCalculus/2852726489_95039873_2394220305.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/calculus_line/1080p60/partial_movie_files/CircleCalculus/2852726489_3405625314_3817828020.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/calculus_line/1080p60/partial_movie_files/CircleCalculus/2852726489_1143250653_1151295857.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/calculus_line/1080p60/partial_movie_files/CircleCalculus/2852726489_1704852926_2764929066.mp4'

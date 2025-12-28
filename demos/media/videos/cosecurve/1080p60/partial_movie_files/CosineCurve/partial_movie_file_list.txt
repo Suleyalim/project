@@ -1,0 +1,4 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/fj/media/videos/cosecurve/1080p60/partial_movie_files/CosineCurve/3977891868_804019694_4137986332.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/fj/media/videos/cosecurve/1080p60/partial_movie_files/CosineCurve/2852726489_140845305_1062702645.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/fj/media/videos/cosecurve/1080p60/partial_movie_files/CosineCurve/2852726489_1190504341_3721452281.mp4'

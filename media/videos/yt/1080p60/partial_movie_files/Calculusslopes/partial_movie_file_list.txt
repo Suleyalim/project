@@ -1,0 +1,5 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/yt/1080p60/partial_movie_files/Calculusslopes/3977891868_460679184_2358810818.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/yt/1080p60/partial_movie_files/Calculusslopes/2852726489_3885991312_1783960237.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/yt/1080p60/partial_movie_files/Calculusslopes/2852726489_1027740876_3996820552.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/media/videos/yt/1080p60/partial_movie_files/Calculusslopes/2852726489_1704852926_3859978477.mp4'

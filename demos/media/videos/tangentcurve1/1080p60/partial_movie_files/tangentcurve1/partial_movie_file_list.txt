@@ -1,0 +1,4 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/fj/media/videos/tangentcurve1/1080p60/partial_movie_files/tangentcurve1/3977891868_3707886665_3639300367.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/fj/media/videos/tangentcurve1/1080p60/partial_movie_files/tangentcurve1/2852726489_3636024140_1516460089.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/fj/media/videos/tangentcurve1/1080p60/partial_movie_files/tangentcurve1/2852726489_1704852926_699795762.mp4'

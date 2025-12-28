@@ -1,0 +1,8 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/fj/media/videos/Wave Interference/1080p60/partial_movie_files/rose/3977891868_123554531_631829896.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/fj/media/videos/Wave Interference/1080p60/partial_movie_files/rose/3977891868_224142423_2153182421.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/fj/media/videos/Wave Interference/1080p60/partial_movie_files/rose/2852726489_1704852926_1973891453.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/fj/media/videos/Wave Interference/1080p60/partial_movie_files/rose/2852726489_2390190628_2409666392.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/fj/media/videos/Wave Interference/1080p60/partial_movie_files/rose/2852726489_1704852926_4208721515.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/fj/media/videos/Wave Interference/1080p60/partial_movie_files/rose/2852726489_1704852926_2786859260.mp4'
+file 'file:C:/Users/User/Desktop/MATEMATİK/4.sınıf/bahar/project/fj/media/videos/Wave Interference/1080p60/partial_movie_files/rose/2852726489_3257661881_3085597748.mp4'
